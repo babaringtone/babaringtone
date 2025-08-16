@@ -1,0 +1,16 @@
+{
+  "name": "setup_backend_project_professional",
+  "version": "1.0.0",
+  "description": "a backend -youtube",
+  "keywords": [
+    "javascript",
+    "backend"
+  ],
+  "license": "ISC",
+  "author": "Shantanu Mulekar",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
